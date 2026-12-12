@@ -8,7 +8,7 @@ class Star //note that this class does NOT extend Floater
   }
   
   public void show(){
-     fill(100);
+     fill(150);
      ellipse(myX,myY,5,5);
   }
 }
