@@ -24,12 +24,13 @@ class Spaceship extends Floater
   public double getY() {
     return myCenterY; 
   }
-  public void setX(double a) {
-    myCenterX = a;
-
+  public double getPointDirection(){
+    return myPointDirection; 
   }
-  public void setY(double b) {
-    myCenterY = b;
-
+  public double getXspeed(){
+    return myXspeed;
+  }
+  public double getYspeed(){
+    return myYspeed;
   }
 }
